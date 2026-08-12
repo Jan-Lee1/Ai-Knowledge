@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>AI 知识库</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+    <!-- =====================================
+         页面整体
+    ====================================== -->
+
+    <div class="app">
+
+        <!-- 页面标题 -->
+
+        <header class="header">
+
+            <h1>AI 知识库</h1>
+
+            <p>
+                基于 RAG 的智能知识问答系统
+            </p>
+
+        </header>
+
+
+        <!-- =====================================
+             主体区域
+        ====================================== -->
+
+        <main class="main">
+
+            <!-- 左侧：知识库 -->
+
+            <section class="knowledge-panel">
+
+                <h2>知识库</h2>
+
+                <p>
+                    上传并管理知识文件
+                </p>
+
+
+                <!-- 文件上传 -->
+
+                <div class="upload-area">
+
+                    <input
+                        type="file"
+                        id="fileInput"
+                    >
+
+                    <button
+                        id="uploadButton"
+                    >
+                        上传文件
+                    </button>
+
+                </div>
+
+
+                <!-- 文件列表 -->
+
+                <div class="document-list">
+
+                    <h3>文件列表</h3>
+
+                    <ul id="documentList">
+
+                        <li>
+                            暂无文件
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </section>
+
+
+            <!-- =====================================
+                 右侧：AI 对话
+            ====================================== -->
+
+            <section class="chat-panel">
+
+                <h2>AI 问答</h2>
+
+
+                <!-- 对话区域 -->
+
+                <div
+                    id="chatMessages"
+                    class="chat-messages"
+                >
+
+                    <div class="message ai-message">
+
+                        你好，我可以根据知识库回答你的问题。
+
+                    </div>
+
+                </div>
+
+
+                <!-- 输入区域 -->
+
+                <div class="chat-input-area">
+
+                    <input
+                        type="text"
+                        id="questionInput"
+                        placeholder="请输入你的问题..."
+                    >
+
+                    <button
+                        id="sendButton"
+                    >
+                        发送
+                    </button>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
